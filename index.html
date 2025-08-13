@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assests/Imgs/image.jpeg" type="image/png" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="box">
+        <h4 class="Head">
+          Playing Music <span id="current_song_number">1</span> of
+          <span id="total_song">3</span>
+        </h4>
+
+        <div class="profile-image">
+          <img class="circle_img" 
+          src="assests/Imgs/falling_down.webp" 
+          alt="falling_down" />
+        </div>
+
+        <h2 class="Music_Name">Falling Down</h2>
+
+        <p class="Singer_Name">Wild Cards</p>
+
+        <div class="audioControl">
+          <audio
+            class="audio-player"
+            id="audio"
+            src="assests/PlayList/Falling Down.m4a"
+          ></audio>
+          <div class="Slider">
+            <div class="time-stamps">
+              <span id="current-time">00:00</span>
+              <input type="range" name="" id="audio_line" /> <br />
+              <span id="total-time">100:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="volume">
+          <button class="volumeUpDown play-btn" id="volume-down">
+            <img
+              src="assests/SVG/volume-down-fill (1).svg"
+              alt="Volume Down"
+            />
+          </button>
+          <input type="range" name="" id="volume-line" />
+          <button class="volumeUpDown play-btn" id="volume-up">
+            <img src="assests/SVG/volume-up-fill (1).svg" alt="Volume Up" />
+          </button>
+        </div>
+
+        <div class="Controls_btn">
+          <button type="button" class="play-btn" id="shuffle">
+            <img
+              class="svg"
+              src="assests/SVG/shuffle (1).svg"
+              alt="Shuffle button"
+            />
+          </button>
+          <button type="button" class="play-btn" id="prev">
+            <img
+              class="svg"
+              src="assests/SVG/skip-start-fill (1).svg"
+              alt="Prev button"
+            />
+          </button>
+          <button type="button" class="play-btn" id="play">
+            <img
+              id="play_pause"
+              class="svg"
+              src="assests/SVG/stop-circle.svg"
+              alt="Play button"
+            />
+          </button>
+          <button type="button" class="play-btn" id="next">
+            <img
+              class="svg"
+              src="assests/SVG/skip-end-fill (1).svg"
+              alt="Next button"
+            />
+          </button>
+          <button type="button" class="play-btn" id="playlist">
+            <img
+              class="svg"
+              src="assests/SVG/music-note-list.svg"
+              alt="PlayList"
+            />
+          </button>
+        </div>
+      </div>
+
+      <div class="PlayList">
+        <h2 class="list">Play List</h2>
+        <div class="song-list" id="song_list"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
